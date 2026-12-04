@@ -1,5 +1,5 @@
-psycopg2-binary==2.9.9
-pymongo==4.8.0
-pandas==2.2.2
-Faker==26.0.0
-python-dotenv==1.0.1
+psycopg2-binary>=2.9.9
+pymongo>=4.8.0
+pandas>=2.2.3
+Faker>=26.0.0
+python-dotenv>=1.0.1
