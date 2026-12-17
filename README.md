@@ -1,5 +1,8 @@
 # 🗄️ Sistema de Onboarding Híbrido — Persistência Poliglota (PostgreSQL + MongoDB)
 
+[![CI Pipeline](https://github.com/tharcylojose/onboarding-sql-nosql/actions/workflows/ci.yml/badge.svg)](https://github.com/tharcylojose/onboarding-sql-nosql/actions/workflows/ci.yml)
+[![Portfólio Live](https://img.shields.io/badge/Terminal_Vivo_%26_SQL_Wasm-tharcylojose.github.io-06B6D4)](https://tharcylojose.github.io/#execucao)
+
 Aplicação de Engenharia de Dados e Back-end em **Python** que demonstra **Persistência Poliglota (*Polyglot Persistence*)** na prática: combinação de **PostgreSQL 16** (integridade relacional ACID para dados cadastrais fixos) e **MongoDB 7** (documentos BSON flexíveis para checklists dinâmicos por cargo), integrados via regras de negócio automatizadas e relatórios analíticos em **Pandas**.
 
 ---
